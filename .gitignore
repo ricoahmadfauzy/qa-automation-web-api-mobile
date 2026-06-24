@@ -20,12 +20,6 @@ Thumbs.db
 
 *.log
 
-# Mobile Automation
-
-apk/
-app/
-android-emulator/
-
 # Temporary files
 
 tmp/
