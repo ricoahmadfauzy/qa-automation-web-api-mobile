@@ -48,6 +48,7 @@ jobs:
         with:
           name: playwright-report
           path: playwright-report
+          if-no-files-found: ignore
 
       - name: Upload Allure Results
         if: always()
@@ -55,3 +56,4 @@ jobs:
         with:
           name: allure-results
           path: allure-results
+          if-no-files-found: ignore
