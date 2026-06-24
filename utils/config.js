@@ -8,4 +8,9 @@ export const config = {
   api: {
     baseUrl: process.env.API_BASE_URL,
   },
+
+  mobile: {
+    username: process.env.MOBILE_USERNAME,
+    password: process.env.MOBILE_PASSWORD,
+  },
 };
