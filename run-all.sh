@@ -1,5 +1,7 @@
 #!/bin/bash
 
+set -e
+
 echo "Running Web Tests..."
 npm run test:web
 

@@ -10,7 +10,7 @@ npm install
 
 echo ""
 echo "Installing Playwright browsers..."
-npx playwright install
+npx playwright install --with-deps
 
 echo ""
 echo "Setup completed successfully!"
