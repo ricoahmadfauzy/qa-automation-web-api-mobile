@@ -1,0 +1,30 @@
+{
+  "name": "qa-automation-takehome",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+"scripts": {
+  "test": "playwright test",
+  "test:web": "playwright test tests/web",
+  "test:api": "playwright test tests/api",
+  "test:mobile": "playwright test tests/mobile"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ricoahmadfauzy/qa-automation-takehome.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ricoahmadfauzy/qa-automation-takehome/issues"
+  },
+  "homepage": "https://github.com/ricoahmadfauzy/qa-automation-takehome#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
