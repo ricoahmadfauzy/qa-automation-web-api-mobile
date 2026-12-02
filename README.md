@@ -1,4 +1,4 @@
-# 🚀 QA Automation Take Home Project
+# 🚀 QA Automation Project
 
 A comprehensive automation testing framework built using **Playwright**, **Appium**, and **Allure Reporting** for **Web**, **API**, and **Mobile** testing.
 
